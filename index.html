@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melody | Portafolio</title>
+
+<style>
+:root {
+    --primary: #6C63FF;
+    --secondary: #00BFA6;
+    --bg: #f5f7fa;
+    --text: #333;
+    --card: #ffffff;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* NAVBAR PC */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: var(--card);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* MENU MOBILE */
+.menu-btn {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 250px;
+    height: 100%;
+    background: var(--card);
+    padding: 20px;
+    transition: 0.4s;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar a {
+    display: block;
+    margin: 15px 0;
+    text-decoration: none;
+    color: var(--text);
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero img {
+    width: 250px;
+    border-radius: 20px;
+    margin-top: 15px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARDS */
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* CONTACT */
+.contact {
+    padding: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--secondary);
+}
+
+/* WHATSAPP */
+.whatsapp {
+    display: inline-block;
+    margin-top: 10px;
+    background: #25D366;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+/* ANIMACIONES */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    .menu-btn {
+        display: block;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>Melody</h2>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    <div class="nav-links">
+        <a href="#perfil">Perfil</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#vision">Visión</a>
+        <a href="#mision">Misión</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</div>
+
+<!-- SIDEBAR MOBILE -->
+<div class="sidebar" id="sidebar">
+    <a href="#perfil">Perfil</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#vision">Visión</a>
+    <a href="#mision">Misión</a>
+    <a href="#contacto">Contacto</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Mi Portafolio Digital</h1>
+    <h2>Melody Isaidi Ajpacaja Hernández</h2>
+    <h3>Astrónoma</h3>
+    <img src="astronoma imagen.jpeg">
+</section>
+
+<!-- CONTENIDO -->
+<section class="grid">
+
+    <div class="card" id="perfil">
+        <h2>Perfil Personal</h2>
+        <p>Apasionada por la astronomía, con una gran curiosidad por el universo, dedicada a la exploración del conocimiento científico y el estudio de los fenómenos celestes.</p>
+    </div>
+
+    <div class="card" id="experiencia">
+        <h2>Experiencia Laboral</h2>
+        <p>Investigadora en observatorios astronómicos, participación en proyectos de análisis de datos espaciales y divulgación científica.</p>
+    </div>
+
+    <div class="card" id="vision">
+        <h2>Visión</h2>
+        <p>Contribuir al avance de la ciencia y expandir el conocimiento humano sobre el universo.</p>
+    </div>
+
+    <div class="card" id="mision">
+        <h2>Misión</h2>
+        <p>Investigar, aprender y compartir el conocimiento astronómico de forma accesible e inspiradora.</p>
+    </div>
+
+</section>
+
+<!-- CONTACTO -->
+<section class="contact" id="contacto">
+    <h2>Contacto</h2>
+
+    <p>📞 55922811</p>
+
+    <!-- BOTON WHATSAPP -->
+    <a class="whatsapp" href="https://wa.me/50255922811" target="_blank">
+        Escribirme por WhatsApp
+    </a>
+
+    <h3>Formulario</h3>
+    <form>
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea placeholder="Tu mensaje"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<script>
+function toggleMenu() {
+    let sidebar = document.getElementById("sidebar");
+    sidebar.style.left = (sidebar.style.left === "0px") ? "-100%" : "0px";
+}
+</script>
+
+</body>
+</html>
